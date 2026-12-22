@@ -11,8 +11,3 @@ A bare-hand **Gesture Controller** built with **MediaPipe Hands**, **OpenCV** an
 6. `main.py` – Main webcam loop and `Gesture Controller` window
 7. `README.md` – Setup and gesture guide
 
-## Setup
-```bash
-git clone <your-repo-url>
-cd virtual-mouse-hand-gesture
-pip install -r requirements.txt
