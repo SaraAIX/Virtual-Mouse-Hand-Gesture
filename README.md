@@ -1,17 +1,18 @@
-# Virtual-Mouse-Hand-Gesture
+# Virtual Mouse Using Hand Gesture Recognition
 
-## Overview
-A real-time virtual mouse controller that uses a standard webcam, *OpenCV, **MediaPipe* (single-shot palm detection + 21 3D hand landmarks), and *PyAutoGUI* to replace physical mouse input with bare-hand gestures. Also includes a Genetic Algorithm (ga_optimizer.py) to tune gesture thresholds and cursor smoothing.
+A bare-hand **Gesture Controller** built with **MediaPipe Hands**, **OpenCV** and **PyAutoGUI**. It tracks 21 3D hand landmarks in real time via a standard webcam and maps gestures to desktop mouse actions, scrolling, system brightness and volume.
 
-## Supported Gestures 
-| # | Function | Gesture |
-|---|----------|---------|
-| 1 | Left Click | Right hand: index & middle up, index touches thumb |
-| 2 | Cursor Moving | Right hand: midpoint of index & middle fingertips |
-| 3 | Right Click | Right hand: index & middle up, middle touches thumb |
-| 4 | Double Click | Right hand: index & middle fingers touch each other |
-| 5 | Stop Cursor | Right hand: open palm facing camera (all 5 fingers visible) |
-| 6 | Brightness Control | Right hand: thumb-index pinch, move left/right |
-| 7 | Volume Control | Right hand: thumb-index pinch, move up/down |
-| 8 | Drag and Drop | Right hand: fold all fingers together (fist), move & release |
-| 9 | Scrolling | Left hand: thumb-index pinch, move up/down/left/right |
+## Project Structure
+1. `.gitignore` – Ignores cache and virtual environment files
+2. `requirements.txt` – Python dependencies
+3. `config.py` – Camera, MediaPipe, smoothing, and sensitivity settings
+4. `system_controls.py` – PyAutoGUI mouse actions, Windows volume (`pycaw`), and brightness control
+5. `gesture_classifier.py` – Landmark feature extraction and gesture classification
+6. `main.py` – Main webcam loop and `Gesture Controller` window
+7. `README.md` – Setup and gesture guide
+
+## Setup
+```bash
+git clone <your-repo-url>
+cd virtual-mouse-hand-gesture
+pip install -r requirements.txt
